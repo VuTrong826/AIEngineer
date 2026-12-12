@@ -4,7 +4,7 @@ from pathlib import Path
 
 sys.path.append(str(Path(__file__).resolve().parent.parent))
 
-from prompt_engineer.prompt import system_prompt
+from PART_2.prompt_engineer.prompt import system_prompt
 MODEL_NAME = "qwen3:1.7b"
 
 def generator(text: str) ->  str:
